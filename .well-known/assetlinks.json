@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.socialstats.widget",
+      "sha256_cert_fingerprints": [
+        "13:42:5C:1B:DE:71:37:E0:55:A9:EE:CE:E5:D2:51:77:31:EA:21:1B:0F:E4:71:FA:33:34:C4:25:01:9D:26:75"
+      ]
+    }
+  }
+]
